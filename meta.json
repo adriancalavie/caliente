@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "requiresMpuc": 14,
+  "hotfixesFormat": null,
+  "versions": [
+    {
+      "id": "0.1.0",
+      "releasedAt": 1794960000000,
+      "updateType": "minor",
+      "promotions": {
+        "downloads": {
+          "generic": "https://drive.proton.me/urls/PLACEHOLDER"
+        }
+      }
+    }
+  ]
+}
